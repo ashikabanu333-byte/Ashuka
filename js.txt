@@ -1,0 +1,5 @@
+function downloadCertificate() {
+  alert("Your certificate is downloading...");
+  // Replace with your actual certificate file link
+  window.location.href = "https://acrobat.adobe.com/id/urn:aaid:sc:AP:ee4fba3a-f6d8-4a89-ab94-29c056779560";
+}
